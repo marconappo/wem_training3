@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 18:31:00</sys_created_on>
+        <sys_id>a0455067c3384b105a0076ec050131e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x.431218.wem.*.x_431218_wem.user</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_security_acl display_value="x.431218.wem.*">a735dc275c384b1094f4d8b3bcdfab50</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_a0455067c3384b105a0076ec050131e9</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 18:31:00</sys_updated_on>
+        <sys_user_role display_value="x_431218_wem.user" name="x_431218_wem.user">f5145c63c3384b105a0076ec050131d0</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

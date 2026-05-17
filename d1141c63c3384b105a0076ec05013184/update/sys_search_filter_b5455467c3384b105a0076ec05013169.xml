@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Plusvalia">7d455467c3384b105a0076ec05013132</ais_search_source>
+        <label>Plusvalia</label>
+        <name>Plusvalia</name>
+        <order>100</order>
+        <search_context_config display_value="WEM AI Search Configuration">a735dc27f3384b10446c48fc9c360151</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 18:31:05</sys_created_on>
+        <sys_id>b5455467c3384b105a0076ec05013169</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Plusvalia</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_update_name>sys_search_filter_b5455467c3384b105a0076ec05013169</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 18:31:05</sys_updated_on>
+    </sys_search_filter>
+</record_update>

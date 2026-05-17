@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="documentacion_que_aporta" table="x_431218_wem_plusvalia" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>documentacion_que_aporta</element>
+            <name>x_431218_wem_plusvalia</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 18:30:17</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>documentacion_que_aporta</sys_name>
+            <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+            <sys_update_name>sys_choice_x_431218_wem_plusvalia_documentacion_que_aporta</sys_update_name>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 18:30:17</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>documentacion_que_aporta</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Resultado de multiplicar el valor catastral del suelo por el coeficiente vigente</label>
+            <language>en</language>
+            <name>x_431218_wem_plusvalia</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 18:30:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 18:30:17</sys_updated_on>
+            <value>metodo_objetivo</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>documentacion_que_aporta</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Por diferencia entre los valores de transmisión y adquisición de los terrenos</label>
+            <language>en</language>
+            <name>x_431218_wem_plusvalia</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 18:30:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 18:30:17</sys_updated_on>
+            <value>metodo_de_estimacion_directa</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

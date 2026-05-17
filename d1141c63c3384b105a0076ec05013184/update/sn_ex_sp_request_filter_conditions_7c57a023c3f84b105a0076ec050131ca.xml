@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_ex_sp_request_filter_conditions">
+    <sn_ex_sp_request_filter_conditions action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <filter table="x_431218_wem_plusvalia">active=false<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="false"/>
+        </filter>
+        <filter_config display_value="Closed">9ee51566ffe12210ac09ffffffffff59</filter_config>
+        <group/>
+        <last_used/>
+        <mobile>false</mobile>
+        <roles/>
+        <sys_class_name>sn_ex_sp_request_filter_conditions</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 19:50:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7c57a023c3f84b105a0076ec050131ca</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>9ee51566ffe12210ac09ffffffffff59</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_update_name>sn_ex_sp_request_filter_conditions_7c57a023c3f84b105a0076ec050131ca</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 19:50:10</sys_updated_on>
+        <table>x_431218_wem_plusvalia</table>
+        <title>Closed</title>
+        <user/>
+    </sn_ex_sp_request_filter_conditions>
+    <sys_translated_text action="delete_multiple" query="documentkey=7c57a023c3f84b105a0076ec050131ca"/>
+</record_update>

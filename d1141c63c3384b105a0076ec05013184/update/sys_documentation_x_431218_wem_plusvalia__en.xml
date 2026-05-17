@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Plusvalia" language="en" table="x_431218_wem_plusvalia">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Plusvalia</label>
+            <language>en</language>
+            <name>x_431218_wem_plusvalia</name>
+            <plural>Plusvalias</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 18:27:18</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Plusvalia</sys_name>
+            <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+            <sys_update_name>sys_documentation_x_431218_wem_plusvalia__en</sys_update_name>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 18:27:18</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

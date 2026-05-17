@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Plusvalia activity formatter fields</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>glide.ui.x_431218_wem_plusvalia_activity.fields</name>
+        <read_roles/>
+        <suffix>x_431218_wem</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 19:05:59</sys_created_on>
+        <sys_id>494d1c2bc3784b105a0076ec050131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.ui.x_431218_wem_plusvalia_activity.fields</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_update_name>sys_properties_494d1c2bc3784b105a0076ec050131ad</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 19:05:59</sys_updated_on>
+        <type>string</type>
+        <value>nombre_y_apellidos,nif_nie_dni,correo_electronico,telefono,es_consecuencia_de_un_fallecimiento,tiene_un_documento_publico_notarial,documentacion_que_aporta,state,assignment_group,assigned_to,work_notes,comments,*Attachments*</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=494d1c2bc3784b105a0076ec050131ad"/>
+</record_update>

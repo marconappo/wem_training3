@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="9e451467c3384b105a0076ec050131d7" sys_domain="global" table="x_431218_wem_plusvalia" version="3" view="workspace-wem-0">
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_431218_wem_plusvalia</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 18:31:07</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9e451467c3384b105a0076ec050131d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_431218_wem_plusvalia</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+            <sys_update_name>sys_ui_section_9e451467c3384b105a0076ec050131d7</sys_update_name>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 18:31:07</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace WEM 0" name="workspace-wem-0">af35dc27d5384b10f562552139cc484f</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WEM">d1141c63c3384b105a0076ec05013184</application>
+        <file_path/>
+        <instance_id>b412f6aedb563dd037d72a591396194e</instance_id>
+        <instance_name>dev207135</instance_name>
+        <name>sys_ui_section_9e451467c3384b105a0076ec050131d7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="9e451467c3384b105a0076ec050131d7" sys_domain="global" table="x_431218_wem_plusvalia" version="3" view="workspace-wem-0"><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_431218_wem_plusvalia</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>aes.creator</sys_created_by><sys_created_on>2026-05-17 18:31:07</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9e451467c3384b105a0076ec050131d7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_431218_wem_plusvalia</sys_name><sys_overrides/><sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package><sys_policy/><sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope><sys_update_name>sys_ui_section_9e451467c3384b105a0076ec050131d7</sys_update_name><sys_updated_by>aes.creator</sys_updated_by><sys_updated_on>2026-05-17 18:31:07</sys_updated_on><sys_user/><title>true</title><view display_value="Workspace WEM 0" name="workspace-wem-0">af35dc27d5384b10f562552139cc484f</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1328517762</payload_hash>
+        <record_name>Plusvalia</record_name>
+        <reverted_from/>
+        <source>f1145c63c3384b105a0076ec050131c3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 18:31:07</sys_created_on>
+        <sys_id>16459467c3384b105a0076ec0501315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3734cba50000001</sys_recorded_at>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 18:31:07</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>d645946753384b10e607246e140c4e5d</update_guid>
+        <update_guid_history>d645946753384b10e607246e140c4e5d:1328517762</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 18:56:45</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>0b03925dad5f426e9083354e0b8d8544</sys_id>
+        <sys_metadata>9e451467c3384b105a0076ec050131d7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_431218_wem_plusvalia</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_parent display_value="Plusvalia">ea6498a3c3384b105a0076ec05013146</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_scope_delete display_value="">0e76487a47644cf2ae8d0891c23bcea4</sys_scope_delete>
+        <sys_update_name>sys_ui_section_9e451467c3384b105a0076ec050131d7</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_9e451467c3384b105a0076ec050131d7">16459467c3384b105a0076ec0501315e</sys_update_version>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 18:56:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

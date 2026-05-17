@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_ex_sp_request_filter_conditions">
+    <sn_ex_sp_request_filter_conditions action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <filter/>
+        <filter_config display_value="For others">4702e19937422210d0675bcc74924b79</filter_config>
+        <group/>
+        <last_used/>
+        <mobile>false</mobile>
+        <roles/>
+        <sys_class_name>sn_ex_sp_request_filter_conditions</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 19:51:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2e87a823c3f84b105a0076ec05013193</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>4702e19937422210d0675bcc74924b79</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_update_name>sn_ex_sp_request_filter_conditions_2e87a823c3f84b105a0076ec05013193</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 19:51:03</sys_updated_on>
+        <table>x_431218_wem_plusvalia</table>
+        <title>For others</title>
+        <user/>
+    </sn_ex_sp_request_filter_conditions>
+    <sys_translated_text action="delete_multiple" query="documentkey=2e87a823c3f84b105a0076ec05013193"/>
+</record_update>

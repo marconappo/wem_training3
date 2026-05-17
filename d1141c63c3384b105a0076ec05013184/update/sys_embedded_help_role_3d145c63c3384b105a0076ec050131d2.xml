@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_431218_wem.user" name="x_431218_wem.user">f5145c63c3384b105a0076ec050131d0</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 18:25:54</sys_created_on>
+        <sys_id>3d145c63c3384b105a0076ec050131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>f5145c63c3384b105a0076ec050131d0</sys_name>
+        <sys_package display_value="WEM" source="x_431218_wem">d1141c63c3384b105a0076ec05013184</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d1141c63c3384b105a0076ec05013184</sys_scope>
+        <sys_update_name>sys_embedded_help_role_3d145c63c3384b105a0076ec050131d2</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 18:25:54</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
